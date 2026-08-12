@@ -26,6 +26,8 @@ bool isValid(string s) {
         }
     }
 
+    if(!st.empty()) return false; 
+
     return true;
 }
 
